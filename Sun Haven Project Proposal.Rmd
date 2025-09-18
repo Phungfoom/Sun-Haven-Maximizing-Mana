@@ -1,0 +1,122 @@
+---
+title: '"Final Project Proposal: Sun Haven"'
+author: '"Phung Tran"'
+date: "2024-10-30"
+output: 
+  html_document:
+    theme: cerulean
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+###### **No partner**
+
+
+ **Professions in Sun Haven (10):**
+ 
+```
+https://sun-haven.fandom.com/wiki/The_Player#Race
+ * Different stats boosted 
+```
+
+**Playable Races (7):**
+```
+https://sun-haven.fandom.com/wiki/Races
+  * Really fun for multiplayer, 8 party, a different type of DND campaign character build
+```
+
+**Towns (3):**
+```
+* Sun Haven: https://sun-haven.fandom.com/wiki/Sun_Haven
+* Nel Vari: https://sun-haven.fandom.com/wiki/Nel%27Vari
+* Withergate: https://sun-haven.fandom.com/wiki/Withergate
+
+ * 3 different towns you can customize your land on with their own set of townsfolk, request       boards, history, and biome.
+```
+
+**Skill Tree (5 Skills, 10 Tiers, ):**
+```
+https://sun-haven.fandom.com/wiki/Skills
+* Reward system is a well-structured incentive system.
+  * The wiki lists experience and gold you get from each crop and I can also double check with my   own gameplay
+  * This information shows how 
+```
+
+***Different ways to make money (Basic 5):***
+```
+   * 1. Exploration (fruits)**
+      * Apple  
+         https://sunhaven.wiki.gg/wiki/Apple  
+      * Orange   
+         https://sunhaven.wiki.gg/wiki/Orange  
+      * Strawberry  
+         https://sunhaven.wiki.gg/wiki/Strawberry
+      * Blueberry
+         https://sunhaven.wiki.gg/wiki/Strawberry
+
+   * 2. Mining(Stone and gems)**
+      * Stone
+         https://sunhaven.wiki.gg/wiki/Stone
+      * Sapphire
+         https://sunhaven.wiki.gg/wiki/Sapphire
+      * Coal
+         https://sunhaven.wiki.gg/wiki/Coal
+      * Copper Ore
+         https://sunhaven.wiki.gg/wiki/Copper_Ore
+
+    * 3. Farming(Basic crops)** 
+      * Wheat
+         https://sunhaven.wiki.gg/wiki/Wheat
+      * Potato
+         https://sunhaven.wiki.gg/wiki/Potato
+      * Corn
+         https://sunhaven.wiki.gg/wiki/Corn
+      * Carrots
+         https://sunhaven.wiki.gg/wiki/Carrot
+
+   * 4. Combat(Basic monsters(they drop money and loot)**
+      * Leafie
+         https://sunhaven.wiki.gg/wiki/Leafie
+      * Floaty Crab
+         https://sunhaven.wiki.gg/wiki/Floaty_Crab
+      * Umbrella Crab
+         https://sunhaven.wiki.gg/wiki/Umbrella_Crab
+      * Crab Knight
+         https://sunhaven.wiki.gg/wiki/Crab_Knight
+
+
+   * 5. Fishing(Fishes)(Can be caught any season and is a common fish)**
+      * Bitterling
+         https://maps.app.goo.gl/paDSzKczmdH78wfc8
+      * Dorado
+         https://sunhaven.wiki.gg/wiki/Dorado
+      * Blue Gill
+         https://sunhaven.wiki.gg/wiki/Blue_Gill
+      * Rainbow Trout
+         https://sunhaven.wiki.gg/wiki/Rainbow_Trout
+```
+-----
+```
+  I had a hard time narrowing down what data I had to extrapolate for this project. My main point in using this data was to showcase this game in its well thought out quality of life updates, as well as its variety in pathways for the main character, within the cozy game circle. Specifically if you like games that are more time-intensive and a collectathon. 
+
+  Some problems with time extensive games is the pay off comes so much later that it can become tedious. Sun Haven rewards you for just playing the game. For example, instead of the traditional route, farming and animal raising, you can make money by mining, making friends/creating items that will make you money. Therefore, you can just use money to buy what you need. It doesn’t mean that farming is completely unnecessary, only if you would like to compelete the acheivemnts. Experience points can be gained through different methods not entirely dependent on the usual task needed to gain it. For example, completing requests from townsfolk can accumulate exp for any of the 5 skills. As a bonus, there are times where you can choose the exp for the skill you want.
+
+  Since you can increase all your stats (including hp and mp) in different ways, 
+Using character as a show model for where my stats are now compared to when I first started. There is no known cap for stats as of yet. Some players have said they’re at 1000, but unable to verify. Personally I am at 550 for MP, and  I am not done with the game and the amount of items I can buy/mkae to increase these stats have no limit so far since they are created using resources constanlty avialable to me.
+
+  I’m not sure how much data I should use because the amount listed up above is manageable. I can add more but I’m unsure of what the boundaries are.
+```
+
+
+**Questions about the graphs I’m planning to make?**
+
+```
+  1. How does the variety in character customization make it open for multiplayers to be interested? What about someone who is just playing alone? Completionist
+
+  2. What are the comparable ways to make money by selling items found in each territory at the start of the game? (Either money or exp)
+
+  3. In a multiplayer setting, how diverse can your gameplay be from the start in just character creation?
+```

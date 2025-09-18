@@ -1,0 +1,98 @@
+---
+title: "Sun Haven Data"
+author: '"Phung Tran"'
+date: "2024-11-10"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(dbplyr)
+library(tidyverse)
+library(tidyr)
+library(ggplot2)
+library(shiny)
+
+```
+
+
+```{r}
+cooked_food <- read.csv('Sun Haven Cooked Food.csv')
+
+animal_product <- read.csv('Sun Haven Farm Animal.csv')
+
+fish <- read.csv("Sun Haven Fish.csv")
+
+foragables <- read.csv('Sun Haven Foragables.csv')
+
+crops <- read.csv('Sun Haven Crops.csv')
+```
+
+Cleaning up data
+
+```{r}
+colnames(cooked_food)
+colnames(crops)
+colnames(foragables)
+colnames(animal_product)
+
+colnames(animal_product) <- trimws(colnames(animal_product))
+
+crops <- crops %>% select(-c(X, X.1, X.2)) # Deleted extra columns in csv file
+
+cooked_food <- cooked_food %>%
+  mutate(across(everything(), ~ na_if(., "")))
+
+foragables <- foragables %>%
+  mutate(across(everything(), ~ na_if(., "")))
+
+animal_product <- animal_product %>%
+  mutate(across(everything(), ~ na_if(., "")))
+
+crops <- crops %>% 
+  mutate(across(everything(), ~ na_if(.,"")))
+
+fish <- fish %>% 
+  mutate(across(everything(), ~ na_if(., "")))
+```
+
+```
+**Introduction
+
+When playing a resource manageent games, players may want to know what ingredietns or crops are useful. Maybe they already know what stat they want to focus on. In a game such as Sun Haven, while the creators tries not to not overload the idea of too much to collect. 
+
+```
+
+```
+change stat boost to actual numerical variable??
+group mana by it's stat boost
+```
+
+Renaming Stat.Boost to stat_boost 
+
+```{r}
+animal_product <- animal_product %>% rename(stat_boost = Stat.Boost)
+
+cooked_food <- cooked_food %>% rename(stat_boost = Stat.Boost)
+
+foragables <- foragables %>% rename(stat_boost = Stat.Boost)
+```
+
+Joining data tables based of stat boost 
+
+```{r}
+# many-to-many is expected 
+#Stat_boost <- cooked_food %>%
+ # left_join(foragables, by = "stat_boost", relationship = "many-to-many") %>%
+  #left_join(animal_product, by = "stat_boost", relationship = "many-to-many")
+
+Stat_boost <- cooked_food %>% 
+  left_join(foragables, by = "stat_boost") %>% 
+  left_join(animal_product, by = "stat_boost")
+
+head(Stat_boost)
+```
+
